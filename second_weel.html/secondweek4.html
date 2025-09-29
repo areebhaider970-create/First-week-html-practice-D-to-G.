@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <input type="email" required>
+     <input type="password" maxlength="5" ><br>
+     <input type="date"><br>
+     <input type="color" value="#ff0000"><br>
+     <input type="range" min="2" max="5"><br>
+     <textarea rows="2" placeholder="Your bio."></textarea>
+     <br>
+     <select name="gender" >
+        <option>Male</option>
+        <option>Female</option>
+        <option>Shemale</option>
+     </select>
+        <fieldset>
+            <legend>CONTACT</legend>
+            <label>City <input list="cities"></label>
+        </fieldset>
+        <input list="cities">
+        <datalist id="cities">
+            <option value="fsd">Fsd</option>
+            <option value="Chnt">Chnt</option>
+        </datalist><br>
+        <meter value="0.5" min="0" max="1" low="0.4" high="0.9"></meter><br>
+        <progress value="0.8" max="1"></progress>
+        <form oninput="sum.value=parseInt(a.value)+parseInt(b.value)">
+            <input id="a" type="number" value="2">+
+            <input id="b" type="number" value="3">=
+            <output name="sum">5</output>
+        </form>
+        <details>
+            <summary>UAF MAIN CAMPUS</summary>
+            <p>Quiz 30%, Project 50%</p>
+        </details>
+        <button id="open">open</button>
+        <dialog id="dlg">
+            <p>Welcome!</p>
+            <form method="dialog"><button>close</button></form>
+        </dialog>
+
+</html>
